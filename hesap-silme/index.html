@@ -1,9 +1,14 @@
 <!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https://peivnbvsalpaikudoqnu.supabase.co; form-action 'none'; base-uri 'none'">
-<title>NEXIVO hesabını sil | NEXIVO</title><link rel="stylesheet" href="/nexivo-policy.css"></head>
+<title>NEXIVO hesabını sil | NEXIVO</title><link rel="stylesheet" href="/nexivo-policy.css"><script src="/hesap-silme/sil.js" defer></script></head>
 <body><header><a href="/">NEXIVO</a><span>Android · QR ödeme simülasyonu</span></header>
 <main><h1>NEXIVO hesabını sil</h1><p>Hesabınızı silmek ücretsiz ve kalıcıdır. Uygulamayı kaldırmak tek başına buluttaki verileri silmez.</p>
 <h2>Uygulamaya erişiminiz varsa</h2><p>Profil → Hesabı sil → Onayla adımlarını izleyin. Web için kod almanız gerekmez.</p>
-<h2>Uygulamayı kaldırdıysanız</h2><p>Uygulamayı yeniden yüklemeden silme talebinizi <a href="mailto:destek@nexivotr.com">destek@nexivotr.com</a> üzerinden “NEXIVO hesap silme” konusuyla iletebilirsiniz. Hesabın size ait olduğunu doğrulamamız gerekir. Anonim hesaplarda yeterli bilgi yoksa hesabı belirleyemeyebiliriz. PIN, silme kodu veya gerçek finansal bilgi göndermeyin.</p></main>
+<h2>Uygulamayı kaldırdıysanız</h2><p>Önceden sakladığınız son hesap silme kodunu kullanın. Bu kod, 1.0.2 sürümünden itibaren Profil → Hesap silme kodu bölümünden alınır. Yeni kod önceki kodu geçersiz kılar. PIN veya işlem referansı değildir.</p>
+<p>Hesabınız, sanal bakiye, kişisel işlem geçmişi ve QR kayıtları aktif sistemden silinir. Karşı tarafta hesabınızdan ayrılmış işlem kayıtları kalabilir. Cihazdaki yerel verileri Android ayarlarından temizleyin.</p>
+<form id="erase" autocomplete="off"><label>Hesap silme kodu<input type="text" id="code" required spellcheck="false" maxlength="36" autocapitalize="none"></label>
+<label><input type="checkbox" required> Hesabımı ve ilişkili verilerimi kalıcı olarak silmek istiyorum.</label>
+<button type="button" id="submit">Hesabımı kalıcı olarak sil</button><p role="status" id="result"></p><noscript>Silme formu için JavaScript’i açın veya aşağıdaki kanaldan başvurun.</noscript></form>
+<h2>Kodunuz yoksa</h2><p>Uygulamayı yeniden yüklemeden silme talebinizi <a href="mailto:destek@nexivotr.com">destek@nexivotr.com</a> üzerinden “NEXIVO hesap silme” konusuyla iletebilirsiniz. Hesabın size ait olduğunu doğrulamamız gerekir. Anonim hesaplarda yeterli bilgi yoksa hesabı belirleyemeyebiliriz. PIN, silme kodu veya gerçek finansal bilgi göndermeyin.</p></main>
 <footer><a href="/gizlilik/">Gizlilik politikası</a><a href="/hesap-silme/">Hesap ve veri silme</a></footer></body></html>
