@@ -28,7 +28,7 @@ function App() {
           <Route path="/vizyon" element={<Vizyon />} />
           <Route path="/iletisim" element={<Iletisim />} />
         </Routes>
-      </main><footer className="site-footer"><div className="shell footer-inner"><p>NEXIVO · Mağazadan nakit fikrini birlikte deneyelim.<br />Demo — gerçek para işlemi yapılmaz.</p><div className="footer-links"><a href="#/vizyon#yol-haritasi">Yol haritası ↗</a><a href="#/iletisim">İletişim ↗</a></div></div></footer>
+      </main><footer className="site-footer"><div className="shell footer-inner"><p>NEXIVO · Mağazadan nakit fikrini birlikte deneyelim.<br />Demo — gerçek para işlemi yapılmaz.</p><div className="footer-links"><a href="/gizlilik/">Gizlilik politikası</a> <a href="/hesap-silme/">Hesap silme</a><a href="#/vizyon#yol-haritasi">Yol haritası ↗</a><a href="#/iletisim">İletişim ↗</a></div></div></footer>
     </div>
   );
 }
